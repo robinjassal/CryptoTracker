@@ -1,0 +1,150 @@
+.coin-container {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 20px;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+}
+
+.coin-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.coin-logo {
+    width: 80px;
+    height: 80px;
+}
+
+.coin-symbol {
+    color: #aaa;
+    margin: 4px 0;
+}
+
+.coin-rank {
+    color: #ffc107;
+    font-weight: 500;
+}
+
+.coin-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+    margin-bottom: 25px;
+    background: linear-gradient(rgba(22, 2, 66, 1), rgb(5, 25, 105));
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.coin-stats h4 {
+    color: #bbb;
+    margin-bottom: 6px;
+}
+
+.coin-stats p {
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.coin-description {
+    margin-bottom: 30px;
+    line-height: 1.7;
+    background: linear-gradient(rgba(22, 2, 66, 1), rgb(5, 25, 105));
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.coin-description h3 {
+    margin-bottom: 10px;
+}
+
+.coin-links {
+    background: linear-gradient(rgba(22, 2, 66, 1), rgb(5, 25, 105));
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.coin-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.coin-links li {
+    margin: 10px 0;
+}
+
+.coin-links a {
+    color: #4da3ff;
+    text-decoration: none;
+}
+
+.coin-links a:hover {
+    text-decoration: underline;
+}
+
+/* Positive/negative colors */
+.positive {
+    color: #4caf50;
+}
+
+.negative {
+    color: #ff5252;
+}
+
+/* Spinner loader */
+.coin-loader {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 60vh;
+    color: #aaa;
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 4px solid #444;
+    border-top-color: #4da3ff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 10px;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .coin-container {
+        margin: 40px 10px;
+        padding: 10px;
+    }
+
+    .coin-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .coin-logo {
+        width: 70px;
+        height: 70px;
+    }
+
+    .coin-stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .coin-description,
+    .coin-links {
+        padding: 15px;
+    }
+}
